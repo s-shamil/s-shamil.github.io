@@ -190,28 +190,6 @@ body {
   font-size: 0.8em;
 }
 
-/* Dark mode support */
-[data-theme="dark"] .slide-card {
-  background: #2d2d2d;
-  border-color: #444;
-}
-
-[data-theme="dark"] .slide-preview {
-  background: #333;
-}
-
-[data-theme="dark"] .slide-title {
-  color: #fff;
-}
-
-[data-theme="dark"] .description {
-  color: #ccc;
-}
-
-[data-theme="dark"] .slide-actions {
-  background: #2d2d2d;
-}
-
 /* Responsive design */
 @media (max-width: 768px) {
   .slides-grid {

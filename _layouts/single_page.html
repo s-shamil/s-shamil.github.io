@@ -125,11 +125,6 @@
         text-align: center;
         margin: 0.75rem 0;
       }
-      
-      .sidebar-theme-toggle {
-        text-align: center;
-        margin-top: 0.75rem;
-      }
     }
     
     /* Extra small screens */
@@ -192,8 +187,8 @@
           <li><a href="#about" class="nav-link active">About</a></li>
           <li><a href="#news" class="nav-link">News</a></li>
           <li><a href="#publications" class="nav-link">Publications</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#teaching" class="nav-link">Teaching</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
           <li><a href="#resume" class="nav-link">Resume</a></li>
           {% if site.blog_name %}
           <li><a href="#blog" class="nav-link">Blog</a></li>
@@ -210,13 +205,6 @@
       </div>
       {% endif %}
       
-      <!-- Theme Toggle -->
-      <div class="sidebar-theme-toggle">
-        <a id="light-toggle" title="Change theme">
-          <i class="fas fa-moon"></i>
-          <i class="fas fa-sun"></i>
-        </a>
-      </div>
     </div>
   </aside>
   
@@ -245,22 +233,10 @@
     <!-- Publications Section -->
     <section id="publications" class="content-section">
       <div class="section-content">
-        <h2 class="section-title">Publications</h2>
-        {% include all_papers.html %}
-      </div>
-    </section>
-    
-    <!-- Projects Section (Research Projects) -->
-    <section id="projects" class="content-section">
-      <div class="section-content">
-        <h2 class="section-title">Projects</h2>
-        <div class="research-content">
-          {% assign research_page = site.pages | where: "title", "Research" | first %}
-          {% if research_page %}
-            {{ research_page.content | markdownify }}
-          {% else %}
-            <p>Research projects and ongoing work will be displayed here.</p>
-          {% endif %}
+        <h2 class="section-title">Selected Publications</h2>
+        <p class="pub-scholar-link">Full list on <a href="https://scholar.google.com/citations?user=w6A616MAAAAJ" target="_blank">Google Scholar</a>.</p>
+        <div class="publications">
+          {% bibliography -f papers -q @*[selected=true]* %}
         </div>
       </div>
     </section>
@@ -275,6 +251,19 @@
             {{ teaching_page.content | markdownify }}
           {% else %}
             <p>Teaching experience and courses will be displayed here.</p>
+          {% endif %}
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="content-section">
+      <div class="section-content">
+        <h2 class="section-title">Services</h2>
+        <div class="services-content">
+          {% assign services_page = site.pages | where: "title", "Services" | first %}
+          {% if services_page %}
+            {{ services_page.content | markdownify }}
           {% endif %}
         </div>
       </div>
@@ -316,6 +305,7 @@
     {% endif %}
   </main>
 
+  {% include scripts/jquery.html %}
   {% include scripts/bootstrap.html %}
   {% include scripts/mansory.html %}
   {% include scripts/misc.html %}

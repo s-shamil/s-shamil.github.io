@@ -8,13 +8,13 @@ middle_name: Salman
 last_name: Shamil
 email: salman.shamil@northsouth.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+  Md Salman Shamil, Lecturer at the Dept. of ECE, North South University. Research in computer vision, 3D video understanding and healthcare applications.
 footer_text: >
   Powered by <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 
 icon: 🎲 # Emoji favicon
-url:  # the base hostname & protocol for your site
+url: https://s-shamil.github.io # the base hostname & protocol for your site
 baseurl: # /~salman # the subpath of your site, e.g. /blog/ ################ IMPORTANT :NOTE: keep empty for github, for deploying on comp.nus.edu.sg/~username, use /~username before building _site
 last_updated: false # set to true if you want to display last updated in the footer
 impressum_path:  # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
@@ -59,7 +59,7 @@ quora_username: # your Quora username
 publons_id: # your ID on Publons
 research_gate_profile: # https://www.researchgate.net/profile/Md-Salman-Shamil # your profile on ResearchGate
 blogger_url: # your blogger URL
-work_url: # https://cse.uiu.ac.bd/faculty/md-salman-shamil/ # your work URL, e.g. faculty page
+work_url: https://ece.northsouth.edu/people/mr-md-salman-shamil/ # your work URL, e.g. faculty page
 keybase_username: # your keybase user name
 wikidata_id: # your wikidata id
 dblp_url: # your DBLP profile url
@@ -73,7 +73,7 @@ panelbear_analytics: XXXXXXXXX # panelbear analytics site ID
 # -----------------------------------------------------------------------------
 
 blog_name: # your blog must have a name for it to show up in the nav bar
-blog_description: a simple whitespace theme for academics
+blog_description:
 permalink: /blog/:year/:title/
 
 # Pagination
@@ -81,7 +81,7 @@ pagination:
   enabled: true
 
 # Comments
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # put your disqus shortname
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # -----------------------------------------------------------------------------
@@ -94,9 +94,6 @@ collections:
       layout: post
     output: true
     permalink: /news/:path/
-  projects:
-    output: true
-    permalink: /projects/:path/
 
 news_limit: 3
 
@@ -121,7 +118,10 @@ kramdown:
 # Includes & excludes
 include: ['_pages']
 exclude:
-  - bin
+  - docs
+  - push_script.sh
+  - README.md
+  - LICENSE
   - Gemfile
   - Gemfile.lock
   - vendor
@@ -163,6 +163,9 @@ scholar:
   style: vancouver
   locale: en
 
+  sort_by: year
+  order: descending
+
   source: /_bibliography/
   bibliography: papers.bib
   bibliography_template: bib
@@ -187,7 +190,6 @@ enable_mansory:             true   # enables automatic project cards arangement
 enable_math:                true   # enables math typesetting (uses MathJax)
 enable_tooltips:            false  # enables automatic tooltip links generated
                                    # for each section titles on pages and posts
-enable_darkmode:            true   # enables switching between light/dark modes
 enable_navbar_social:       false  # enables displaying social links in the
                                    # navbar on the about page
 enable_project_categories:  false   # enables categorization of projects into

@@ -6,15 +6,27 @@ title: Teaching
 nav: true
 ---
 <ul>
+	<li> Courses instructed as a Lecturer at the Department of ECE, NSU.
+	<ul>
+		<li>
+			<b>CSE 115: Programming Language I</b>
+		</li>
+		<li>
+			<b>CSE 273: Theory of Computation</b>
+		</li>
+		<li>
+			<b>CSE 323: Operating System Design</b>
+		</li>
+	</ul>
+	</li>
+
 	<li> Teaching Assistant duty at SoC, NUS.
 	<ul>
 		<li>
 			<b>CS4243 Computer Vision and Pattern Recognition</b>. Instructor: <a href="https://www.comp.nus.edu.sg/~ayao/">Angela Yao</a>
-			<p>Designed and graded lab sessions, assignments, and other assessments. Assisted in coordinating logistical aspects.</p>
 		</li>
 		<li>
 			<b>BT3017 Feature Engineering for Machine Learning</b>. Instructor: <a href="https://www.comp.nus.edu.sg/~ngtk/">NG Teck Khim</a>
-			<p>Conducted tutorial classes for teaching data handling and feature engineering. Evaluated assignments and provided consultation hours.</p>
 		</li>
 	</ul>
 	</li>
@@ -54,9 +66,7 @@ nav: true
 
 </ul>
 
-<!-- 
-
-	<!-- <ul>
+<!-- <ul>
 		<li>
 			<b>CSE 423: Simulation and Modeling [Fall 2021, Summer 2021]</b>
 			<p>Simulation methods, model building, random number generator, statistical analysis of results, validation and verification techniques; Digital simulation of continuous system; Simulation and analytical methods for analysis of computer systems and practical problems in business and practice; Introduction to simulation packages.</p>

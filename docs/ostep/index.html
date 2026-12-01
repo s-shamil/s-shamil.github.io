@@ -15,7 +15,7 @@
   | OS Slides
 
 </title>
-<meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+<meta name="description" content="Md Salman Shamil, Lecturer at the Dept. of ECE, North South University. Research in computer vision, 3D video understanding and healthcare applications.
 ">
 
 <!-- Open Graph -->
@@ -63,19 +63,6 @@ body {
 }
 </style>
 
-<!-- Theming - load immediately for proper dark mode -->
-
-<script>
-// Inline critical theme detection to prevent flash
-(function() {
-  const theme = localStorage.getItem('theme') || 'light';
-  if (theme === 'dark') {
-    document.documentElement.setAttribute('data-theme', 'dark');
-  }
-})();
-</script>
-
-
 
 
 
@@ -105,7 +92,7 @@ body {
     <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
     <div class="container">
       
-      <a class="navbar-brand title font-weight-lighter" href="/">
+      <a class="navbar-brand title font-weight-lighter" href="https://s-shamil.github.io/">
        Md <span class="font-weight-bold">Salman</span>  Shamil
       </a>
       
@@ -148,8 +135,8 @@ body {
           
           
           <li class="nav-item ">
-              <a class="nav-link" href="/research/">
-                Research
+              <a class="nav-link" href="/resume/">
+                Resume
                 
               </a>
           </li>
@@ -159,8 +146,8 @@ body {
           
           
           <li class="nav-item ">
-              <a class="nav-link" href="/resume/">
-                Resume
+              <a class="nav-link" href="/services/">
+                Services
                 
               </a>
           </li>
@@ -179,20 +166,6 @@ body {
           
           
           
-          
-          
-          
-          
-          
-          
-          
-          
-            <div class="toggle-container">
-              <a id="light-toggle">
-                  <i class="fas fa-moon"></i>
-                  <i class="fas fa-sun"></i>
-              </a>
-            </div>
           
         </ul>
       </div>
@@ -221,9 +194,6 @@ body {
   </p>
 
   <div class="slides-grid">
-    
-      
-      
     
       
       
@@ -825,255 +795,6 @@ body {
       
       
     
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
-      
-      
-    
   </div>
 
   <!-- Sample Questions -->
@@ -1214,28 +935,6 @@ body {
   font-size: 0.8em;
 }
 
-/* Dark mode support */
-[data-theme="dark"] .slide-card {
-  background: #2d2d2d;
-  border-color: #444;
-}
-
-[data-theme="dark"] .slide-preview {
-  background: #333;
-}
-
-[data-theme="dark"] .slide-title {
-  color: #fff;
-}
-
-[data-theme="dark"] .description {
-  color: #ccc;
-}
-
-[data-theme="dark"] .slide-actions {
-  background: #2d2d2d;
-}
-
 /* Responsive design */
 @media (max-width: 768px) {
   .slides-grid {
@@ -1279,14 +978,9 @@ body {
 
   <!-- Load scripts after content for faster initial render -->
   <!-- jQuery -->
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
 
   
-  
-  <script defer src="/assets/js/theme.js"></script>
-  <script defer src="/assets/js/dark_mode.js"></script>
-  
-
   <!-- Bootsrap & MDB scripts -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.4.4/umd/popper.min.js" integrity="sha512-eUQ9hGdLjBjY3F41CScH3UX+4JDSI9zXeroz7hJ+RteoCaY+GP/LDoM8AO+Pt+DRFw3nXqsjh9Zsts8hnYv8/A==" crossorigin="anonymous"></script>
 <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha512-M5KW3ztuIICmVIhjSqXe01oV2bpe248gOxqmlcYrEzAvws7Pw3z6BK0iGbrwvdrUQUhi3eXgtxp5I8PDo9YfjQ==" crossorigin="anonymous"></script>

@@ -217,21 +217,6 @@
   }
 }
 
-.sidebar-theme-toggle {
-  text-align: center;
-  
-  a {
-    color: var(--global-text-color-light);
-    font-size: 1.2rem;
-    cursor: pointer;
-    transition: color 0.3s ease;
-    
-    &:hover {
-      color: var(--global-theme-color);
-    }
-  }
-}
-
 // Main Content Styles - Alembic Inspired
 .main-content {
   margin-left: 320px;
@@ -284,7 +269,8 @@
   font-size: 1rem;
   line-height: 1.6;
   color: var(--global-text-color);
-  
+  text-align: justify;
+
   p {
     margin-bottom: 1.25rem;
   }

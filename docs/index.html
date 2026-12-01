@@ -12,7 +12,7 @@
 
 
 </title>
-<meta name="description" content="A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
+<meta name="description" content="Md Salman Shamil, Lecturer at the Dept. of ECE, North South University. Research in computer vision, 3D video understanding and healthcare applications.
 ">
 
 <!-- Open Graph -->
@@ -59,19 +59,6 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 </style>
-
-<!-- Theming - load immediately for proper dark mode -->
-
-<script>
-// Inline critical theme detection to prevent flash
-(function() {
-  const theme = localStorage.getItem('theme') || 'light';
-  if (theme === 'dark') {
-    document.documentElement.setAttribute('data-theme', 'dark');
-  }
-})();
-</script>
-
 
 
 
@@ -212,11 +199,6 @@ body {
         text-align: center;
         margin: 0.75rem 0;
       }
-      
-      .sidebar-theme-toggle {
-        text-align: center;
-        margin-top: 0.75rem;
-      }
     }
     
     /* Extra small screens */
@@ -280,8 +262,8 @@ body {
           <li><a href="#about" class="nav-link active">About</a></li>
           <li><a href="#news" class="nav-link">News</a></li>
           <li><a href="#publications" class="nav-link">Publications</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#teaching" class="nav-link">Teaching</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
           <li><a href="#resume" class="nav-link">Resume</a></li>
           
         </ul>
@@ -302,7 +284,7 @@ body {
 
 
 
-
+<a href="https://ece.northsouth.edu/people/mr-md-salman-shamil/" target="_blank" title="Work" rel="external nofollow noopener"><i class="fas fa-briefcase"></i></a>
 
 
 
@@ -313,13 +295,6 @@ body {
       </div>
       
       
-      <!-- Theme Toggle -->
-      <div class="sidebar-theme-toggle">
-        <a id="light-toggle" title="Change theme">
-          <i class="fas fa-moon"></i>
-          <i class="fas fa-sun"></i>
-        </a>
-      </div>
     </div>
   </aside>
   
@@ -330,9 +305,7 @@ body {
       <div class="section-content">
         <!-- <h2 class="section-title">About</h2> -->
         <div class="about-text">
-          <p>Hi, I am a Lecturer at the Dept. of ECE, <a href="https://ece.northsouth.edu/" rel="external nofollow noopener" target="_blank">North South University (NSU)</a>, Dhaka. I graduated with a <b>Master of Science</b> (Research) from School of Computing, <a href="https://nus.edu.sg/" rel="external nofollow noopener" target="_blank">National University of Singapore (NUS)</a> in 2025. During my time at NUS, I worked with Prof. <a href="https://www.comp.nus.edu.sg/~ayao/" rel="external nofollow noopener" target="_blank">Angela Yao</a> in the <a href="https://cvml.comp.nus.edu.sg/" rel="external nofollow noopener" target="_blank">CVML@NUS</a> lab, focusing on the utilization of 3D hand poses for multimodal action recognition. Previously, I completed my <b>Bachelor of Science</b> from the Dept. of CSE, <a href="https://www.buet.ac.bd/web/" rel="external nofollow noopener" target="_blank">Bangladesh University of Engineering and Technology (BUET)</a> in 2021, where I worked with Prof. <a href="http://msrahman.buet.ac.bd/" rel="external nofollow noopener" target="_blank">M. Sohel Rahman</a> on computer vision for medical images. We also worked on agent-based modeling for infectious diseases. Before joining NSU, I was a Lecturer in the Dept. of CSE, <a href="https://cse.uiu.ac.bd/" rel="external nofollow noopener" target="_blank">United International University (UIU)</a> from February 2021, including a study leave for my master’s.</p>
-
-<p>I am broadly interested in computer vision research, including 3D video understanding and healthcare applications.</p>
+          <p>Hi, I am a researcher and educator, working as a Lecturer in the Dept. of ECE at <a href="https://ece.northsouth.edu/" rel="external nofollow noopener" target="_blank">North South University (NSU)</a>, Dhaka. My research focuses on making multimodal models efficient and reliable, especially for video understanding under limited compute (<a href="https://s-shamil.github.io/HandFormer/" target="_blank">ECCV 2024</a>, <a href="https://arxiv.org/abs/2611.37419" rel="external nofollow noopener" target="_blank">EACL 2027</a>). I have also worked on <a href="https://www.sciencedirect.com/science/article/abs/pii/S2210650226003287" rel="external nofollow noopener" target="_blank">combinatorial optimization</a>, <a href="https://www.sciencedirect.com/science/article/abs/pii/S0010482522001779" rel="external nofollow noopener" target="_blank">medical image segmentation</a>, and <a href="https://link.springer.com/article/10.1007/s12559-020-09801-w" rel="external nofollow noopener" target="_blank">infectious disease modeling</a>. I received my M.Sc. from <a href="https://nus.edu.sg/" rel="external nofollow noopener" target="_blank">NUS</a>, where I was advised by Prof. <a href="https://www.comp.nus.edu.sg/~ayao/" rel="external nofollow noopener" target="_blank">Angela Yao</a>. Previously, I earned my B.Sc. in CSE from <a href="https://www.buet.ac.bd/web/" rel="external nofollow noopener" target="_blank">BUET</a>, where I worked with Prof. <a href="http://msrahman.buet.ac.bd/" rel="external nofollow noopener" target="_blank">M. Sohel Rahman</a>.</p>
 
 <!-- <p style="font-size:18px; font-family:'Libre Baskerville'"><i><b>P.S. </b>You can use "Salman" only as my first name</i></p> -->
 
@@ -349,6 +322,22 @@ body {
   
     <div class="news-container">
       <ul class="news-list">
+        
+          <li class="news-item">
+            <span class="news-date">[Nov 2026]</span>
+            <span class="news-content">
+              My first-author paper <a href="https://arxiv.org/abs/2611.37419" rel="external nofollow noopener" target="_blank">Generic, Not Wrong</a> is accepted to <a href="https://2027.eacl.org/" rel="external nofollow noopener" target="_blank">EACL 2027</a> Findings. <a href="https://arxiv.org/abs/2611.37419" target="_blank" style="background: #20b2aa; color: white; padding: 3px 6px; border-radius: 4px; text-decoration: none; white-space: nowrap;" rel="external nofollow noopener"><i class="fas fa-external-link-alt"></i> arXiv</a>
+
+            </span>
+          </li>
+        
+          <li class="news-item">
+            <span class="news-date">[Nov 2026]</span>
+            <span class="news-content">
+              Our work on Neural ACO (EN-ACO) got accepted to <a href="https://www.sciencedirect.com/journal/swarm-and-evolutionary-computation" rel="external nofollow noopener" target="_blank">Swarm and Evolutionary Computation</a>. <a href="https://www.sciencedirect.com/science/article/abs/pii/S2210650226003287" target="_blank" style="background: #20b2aa; color: white; padding: 3px 6px; border-radius: 4px; text-decoration: none; white-space: nowrap;" rel="external nofollow noopener"><i class="fas fa-external-link-alt"></i> Link</a>
+
+            </span>
+          </li>
         
           <li class="news-item">
             <span class="news-date">[Sep 2025]</span>
@@ -377,7 +366,7 @@ body {
           <li class="news-item">
             <span class="news-date">[Sep 2024]</span>
             <span class="news-content">
-              Attending <a href="https://eccv2024.ecva.net/Conferences/2024" rel="external nofollow noopener" target="_blank">ECCV 2024</a> in Milan to present <a href="https://s-shamil.github.io/HandFormer/" rel="external nofollow noopener" target="_blank">HandFormer</a>. Will also be at the <a href="https://hands-workshop.org/workshop2024.html" rel="external nofollow noopener" target="_blank">HANDS Workshop</a>.
+              Attending <a href="https://eccv2024.ecva.net/Conferences/2024" rel="external nofollow noopener" target="_blank">ECCV 2024</a> in Milan to present <a href="https://s-shamil.github.io/HandFormer/" target="_blank">HandFormer</a>. Will also be at the <a href="https://hands-workshop.org/workshop2024.html" rel="external nofollow noopener" target="_blank">HANDS Workshop</a>.
 
             </span>
           </li>
@@ -385,7 +374,7 @@ body {
           <li class="news-item">
             <span class="news-date">[Jul 2024]</span>
             <span class="news-content">
-              <a href="https://s-shamil.github.io/HandFormer/" rel="external nofollow noopener" target="_blank">HandFormer</a> is accepted to <a href="https://eccv2024.ecva.net/Conferences/2024" rel="external nofollow noopener" target="_blank">ECCV 2024</a> main conference.
+              <a href="https://s-shamil.github.io/HandFormer/" target="_blank">HandFormer</a> is accepted to <a href="https://eccv2024.ecva.net/Conferences/2024" rel="external nofollow noopener" target="_blank">ECCV 2024</a> main conference.
 
             </span>
           </li>
@@ -393,15 +382,15 @@ body {
           <li class="news-item">
             <span class="news-date">[Jun 2024]</span>
             <span class="news-content">
-              Attending <a href="https://cvpr.thecvf.com/Conferences/2024" rel="external nofollow noopener" target="_blank">CVPR 2024</a> in Seattle. Will present <a href="https://s-shamil.github.io/HandFormer/" rel="external nofollow noopener" target="_blank">HandFormer</a> at the <a href="https://egovis.github.io/cvpr24/" rel="external nofollow noopener" target="_blank">EgoVis Workshop</a>.
+              Attending <a href="https://cvpr.thecvf.com/Conferences/2024" rel="external nofollow noopener" target="_blank">CVPR 2024</a> in Seattle. Will present <a href="https://s-shamil.github.io/HandFormer/" target="_blank">HandFormer</a> at the <a href="https://egovis.github.io/cvpr24/" rel="external nofollow noopener" target="_blank">EgoVis Workshop</a>.
 
             </span>
           </li>
         
           <li class="news-item">
-            <span class="news-date">[Aug 2024]</span>
+            <span class="news-date">[Mar 2024]</span>
             <span class="news-content">
-              Check out <a href="https://s-shamil.github.io/HandFormer/" rel="external nofollow noopener" target="_blank">HandFormer</a> preprint. We leverage 3D hand poses for efficient action recognition. <a href="https://arxiv.org/abs/2403.09805" target="_blank" style="background: #20b2aa; color: white; padding: 3px 6px; border-radius: 4px; text-decoration: none; white-space: nowrap;" rel="external nofollow noopener"><i class="fas fa-external-link-alt"></i>arXiv</a>
+              Check out <a href="https://s-shamil.github.io/HandFormer/" target="_blank">HandFormer</a>. We leverage 3D hand poses for efficient action recognition. <a href="https://arxiv.org/abs/2403.09805" target="_blank" style="background: #20b2aa; color: white; padding: 3px 6px; border-radius: 4px; text-decoration: none; white-space: nowrap;" rel="external nofollow noopener"><i class="fas fa-external-link-alt"></i> arXiv</a>
 
             </span>
           </li>
@@ -425,13 +414,13 @@ body {
           <li class="news-item">
             <span class="news-date">[Mar 2022]</span>
             <span class="news-content">
-              UG thesis on lung tumor segmentation got accepted to <a href="https://www.sciencedirect.com/journal/computers-in-biology-and-medicine" rel="external nofollow noopener" target="_blank">Computers in Biology and Medicine</a>. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0010482522001779" target="_blank" style="background: #20b2aa; color: white; padding: 3px 6px; border-radius: 4px; text-decoration: none; white-space: nowrap;" rel="external nofollow noopener"><i class="fas fa-external-link-alt"></i> Link</a>
+              UG thesis on tumor segmentation got accepted to <a href="https://www.sciencedirect.com/journal/computers-in-biology-and-medicine" rel="external nofollow noopener" target="_blank">Computers in Biology and Medicine</a>. <a href="https://www.sciencedirect.com/science/article/abs/pii/S0010482522001779" target="_blank" style="background: #20b2aa; color: white; padding: 3px 6px; border-radius: 4px; text-decoration: none; white-space: nowrap;" rel="external nofollow noopener"><i class="fas fa-external-link-alt"></i> Link</a>
 
             </span>
           </li>
         
           <li class="news-item">
-            <span class="news-date">[Mar 2022]</span>
+            <span class="news-date">[Mar 2021]</span>
             <span class="news-content">
               Joined the <a href="https://cse.uiu.ac.bd/" rel="external nofollow noopener" target="_blank">Dept. of CSE, UIU</a> as a Lecturer.
 
@@ -474,636 +463,639 @@ body {
     <!-- Publications Section -->
     <section id="publications" class="content-section">
       <div class="section-content">
-        <h2 class="section-title">Publications</h2>
+        <h2 class="section-title">Selected Publications</h2>
+        <p class="pub-scholar-link">Full list on <a href="https://scholar.google.com/citations?user=w6A616MAAAAJ" target="_blank" rel="external nofollow noopener">Google Scholar</a>.</p>
         <div class="publications">
-  <ol class="bibliography">
+          <ol class="bibliography">
 <li>
-<div class="row">
-  <div class="col-sm-2 abbr">
+
+
+
+  
   
     
-    <abbr class="badge">ECCV</abbr>
+  
     
   
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      
+      
+
+
+
+
+
+
+<div class="pub-entry" id="shamil2027generic">
+  <div class="pub-thumb">
+    
+      <img src="/assets/img/publication_preview/generic_not_wrong.png" alt="Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning" loading="lazy">
+    
   </div>
 
-  <div id="shamil2024utility" class="col-sm-8">
-    
-      <div class="title">On the utility of 3d hand poses for action recognition</div>
-      <div class="author">
-        
-          
-          
-          
-          
-          
-          
-            
-              
-                <span class="author-self">Md Salman Shamil</span>,
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://dibschat.github.io/" target="_blank" rel="external nofollow noopener">Dibyadip Chatterjee</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://fadimesener.github.io/" target="_blank" rel="external nofollow noopener">Fadime Sener</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://scholar.google.com/citations?user=SUd2LJUAAAAJ&amp;hl=en" target="_blank" rel="external nofollow noopener">Shugao Ma</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  and <a href="https://www.comp.nus.edu.sg/~ayao/" target="_blank" rel="external nofollow noopener">Angela Yao</a>
-                
-              
-            
-          
-        
-      </div>
+  <div class="pub-body">
+    <div class="pub-title">Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning</div>
 
-      <div class="periodical">
+    <div class="pub-authors">
       
-        <em>In European Conference on Computer Vision</em>
-      
-      
-        2024
-      
-      </div>
-    
+        
+        
+        
+        
+        
+        
 
-    <div class="links">
-    
-      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-    
-    
-    
-    
-      <a href="https://s-shamil.github.io/HandFormer/" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">HTML</a>
-    
-    
+        <span class="author-self">Md Salman Shamil</span>
       
-      <a href="/assets/pdf/HandFormer.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        and <a href="https://sites.google.com/view/adnanarefeen/home" target="_blank" rel="external nofollow noopener">Md Adnan Arefeen</a>
       
-    
-    
-    
-    
-    
-    
-    
     </div>
 
-    <!-- Hidden abstract block -->
-    
-    <div class="abstract hidden">
-      <p>3D hand poses are an under-explored modality for action recognition. Poses are compact yet informative and can greatly benefit applications with limited compute budgets. However, poses alone offer an incomplete understanding of actions, as they cannot fully capture objects and environments with which humans interact. To efficiently model hand-object interactions, we propose HandFormer, a novel multimodal transformer. HandFormer combines 3D hand poses at a high temporal resolution for fine-grained motion modeling with sparsely sampled RGB frames for encoding scene semantics. Observing the unique characteristics of hand poses, we temporally factorize hand modeling and represent each joint by its short-term trajectories. This factorized pose representation combined with sparse RGB samples is remarkably efficient and achieves high accuracy. Unimodal HandFormer with only hand poses outperforms existing skeleton-based methods at 5× fewer FLOPs. With RGB, we achieve new state-of-the-art performance on Assembly101 and H2O with significant improvements in egocentric action recognition.</p>
-    </div>
     
 
-    <!-- Hidden bibtex block -->
-    
+    <div class="pub-links">
+      
+      
+        <a href="https://arxiv.org/abs/2611.37419" class="pub-btn" target="_blank" rel="external nofollow noopener">arXiv</a>
+      
+      
+      
+    </div>
+
+    <div class="pub-venue">
+      
+      
+        <a href="https://2027.eacl.org/" target="_blank" rel="external nofollow noopener">EACL 2027 (Findings)</a>
+      
+    </div>
   </div>
 </div>
 </li>
 <li>
-<div class="row">
-  <div class="col-sm-2 abbr">
+
+
+
+  
   
     
-    <abbr class="badge">CIBM</abbr>
+  
     
   
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      
+      
+
+
+
+
+
+
+<div class="pub-entry" id="niloy2026enaco">
+  <div class="pub-thumb">
+    
+      <img src="/assets/img/publication_preview/en_aco.png" alt="EN-ACO: Rethinking Heuristic Learning and Pheromone Update Rules for Neural Ant Colony Optimization" loading="lazy">
+    
   </div>
 
-  <div id="farheen2022revisiting" class="col-sm-8">
-    
-      <div class="title">Revisiting segmentation of lung tumors from CT images</div>
-      <div class="author">
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://scholar.google.com/citations?user=nQMZRv8AAAAJ&amp;hl=en" target="_blank" rel="external nofollow noopener">Farhanaz Farheen</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-          
-          
-            
-              
-                <span class="author-self">Md Salman Shamil</span>,
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://sites.google.com/view/nibtehaz/" target="_blank" rel="external nofollow noopener">Nabil Ibtehaz</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  and <a href="https://msrahman.buet.ac.bd/" target="_blank" rel="external nofollow noopener">M Sohel Rahman</a>
-                
-              
-            
-          
-        
-      </div>
+  <div class="pub-body">
+    <div class="pub-title">EN-ACO: Rethinking Heuristic Learning and Pheromone Update Rules for Neural Ant Colony Optimization</div>
 
-      <div class="periodical">
+    <div class="pub-authors">
       
-        <em>Computers in Biology and Medicine</em>
-      
-      
-        2022
-      
-      </div>
-    
+        
+        
+        
+        
+        
+        
 
-    <div class="links">
-    
-      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-    
-    
-    
-    
-      <a href="https://www.sciencedirect.com/science/article/abs/pii/S0010482522001779" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">HTML</a>
-    
-    
+        Md Nayem Ahmed Niloy,
       
-      <a href="/assets/pdf/LungPaper.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
+        
+        
+        
+        
+        
+        
+
+        Md Saif Sarwar,
       
-    
-    
-    
-    
-    
-    
-    
+        
+        
+        
+        
+        
+        
+
+        <span class="author-self">Md Salman Shamil</span>,
+      
+        
+        
+        
+        
+        
+        
+
+        Azizur Rahman Anik,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://scholar.google.com/citations?user=vIJnC3YAAAAJ&amp;hl=en" target="_blank" rel="external nofollow noopener">Muhammad Ali Nayeem</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://msrahman.buet.ac.bd/" target="_blank" rel="external nofollow noopener">M Sohel Rahman</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        and <a href="https://sites.google.com/view/adnanarefeen/home" target="_blank" rel="external nofollow noopener">Md Adnan Arefeen</a>
+      
     </div>
 
-    <!-- Hidden abstract block -->
-    
-    <div class="abstract hidden">
-      <p>Lung cancer is a leading cause of death throughout the world. Because the prompt diagnosis of tumors allows oncologists to discern their nature, type, and mode of treatment, tumor detection and segmentation from CT scan images is a crucial field of study. This paper investigates lung tumor segmentation via a two-dimensional Discrete Wavelet Transform (DWT) on the LOTUS dataset (31,247 training, and 4458 testing samples) and a Deeply Supervised MultiResUNet model. Coupling the DWT, which is used to achieve a more meticulous textural analysis while integrating information from neighboring CT slices, with the deep supervision of the model architecture results in an improved dice coefficient of 0.8472. A key characteristic of our approach is its avoidance of 3D kernels (despite being used for a 3D segmentation task), thereby making it quite lightweight.</p>
-    </div>
     
 
-    <!-- Hidden bibtex block -->
-    
-  </div>
-</div>
-</li>
-<li>
-<div class="row">
-  <div class="col-sm-2 abbr">
-  
-    
-    <abbr class="badge">COGN</abbr>
-    
-  
-  </div>
-
-  <div id="shamil2021agent" class="col-sm-8">
-    
-      <div class="title">An Agent-Based Modeling of COVID-19: Validation, Analysis, and Recommendations</div>
-      <div class="author">
-        
-          
-          
-          
-          
-          
-          
-            
-              
-                <span class="author-self">Md Salman Shamil</span>,
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://scholar.google.com/citations?user=nQMZRv8AAAAJ&amp;hl=en" target="_blank" rel="external nofollow noopener">Farhanaz Farheen</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://sites.google.com/view/nibtehaz/" target="_blank" rel="external nofollow noopener">Nabil Ibtehaz</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://irtesamweb.github.io/" target="_blank" rel="external nofollow noopener">Irtesam Mahmud Khan</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  and <a href="https://msrahman.buet.ac.bd/" target="_blank" rel="external nofollow noopener">M Sohel Rahman</a>
-                
-              
-            
-          
-        
-      </div>
-
-      <div class="periodical">
+    <div class="pub-links">
       
-        <em>Cognitive Computation</em>
+        <a href="https://www.sciencedirect.com/science/article/abs/pii/S2210650226003287" class="pub-btn" target="_blank" rel="external nofollow noopener">Paper</a>
       
       
-        2021
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7203457" class="pub-btn" target="_blank" rel="external nofollow noopener">Preprint</a>
       
-      </div>
-    
-
-    <div class="links">
-    
-      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-    
-    
-    
-    
-      <a href="https://link.springer.com/article/10.1007/s12559-020-09801-w" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">HTML</a>
-    
-    
       
-      <a href="/assets/pdf/Shamil2021.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
       
-    
-    
-    
-    
-    
-    
-    
     </div>
 
-    <!-- Hidden abstract block -->
-    
-    <div class="abstract hidden">
-      <p>The coronavirus disease 2019 (COVID-19) has resulted in an ongoing pandemic worldwide. Countries have adopted non-pharmaceutical interventions (NPI) to slow down the spread. This study proposes an agent-based model that simulates the spread of COVID-19 among the inhabitants of a city. The agent-based model can be accommodated for any location by integrating parameters specific to the city. The simulation gives the number of total COVID-19 cases. Considering each person as an agent susceptible to COVID-19, the model causes infected individuals to transmit the disease via various actions performed every hour. The model is validated by comparing the simulation to the real data of Ford County, KS, USA. Different interventions, including contact tracing, are applied on a scaled-down version of New York City, USA, and the parameters that lead to a controlled epidemic are determined. Our experiments suggest that contact tracing via smartphones with more than 60% of the population owning a smartphone combined with city-wide lockdown results in the effective reproduction number (Rt) to fall below 1 within 3 weeks of intervention. For 75% or more smartphone users, new infections are eliminated, and the spread is contained within 3 months of intervention. Contact tracing accompanied with early lockdown can suppress the epidemic growth of COVID-19 completely with sufficient smartphone owners. In places where it is difficult to ensure a high percentage of smartphone ownership, tracing only emergency service providers during a lockdown can go a long way to contain the spread.</p>
+    <div class="pub-venue">
+      
+      
+        <a href="https://www.sciencedirect.com/journal/swarm-and-evolutionary-computation" target="_blank" rel="external nofollow noopener">Swarm and Evolutionary Computation 2026</a>
+      
     </div>
-    
-
-    <!-- Hidden bibtex block -->
-    
   </div>
 </div>
 </li>
 <li>
-<div class="row">
-  <div class="col-sm-2 abbr">
+
+
+
+  
   
     
-    <abbr class="badge">arXiv</abbr>
+  
     
   
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      
+      
+
+
+
+
+
+
+<div class="pub-entry" id="shamil2024utility">
+  <div class="pub-thumb">
+    
+      <img src="/assets/img/publication_preview/handformer.png" alt="On the Utility of 3D Hand Poses for Action Recognition" loading="lazy">
+    
   </div>
 
-  <div id="habib2021counting" class="col-sm-8">
-    
-      <div class="title">Counting and Verifying Abelian Border Arrays of Binary Words</div>
-      <div class="author">
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  <a href="https://mh7111997.github.io/" target="_blank" rel="external nofollow noopener">Mursalin Habib</a>,
-                
-              
-            
-          
-        
-          
-          
-          
-          
-          
-          
-            
-              
-                <span class="author-self">Md Salman Shamil</span>,
-              
-            
-          
-        
-          
-          
-          
-          
-            
-              
-                
-                
-          
-          
-          
-            
-              
-                
-                  and <a href="https://msrahman.buet.ac.bd/" target="_blank" rel="external nofollow noopener">M Sohel Rahman</a>
-                
-              
-            
-          
-        
-      </div>
+  <div class="pub-body">
+    <div class="pub-title">On the Utility of 3D Hand Poses for Action Recognition</div>
 
-      <div class="periodical">
+    <div class="pub-authors">
       
-        <em>arXiv preprint arXiv:2111.00259</em>
-      
-      
-        2021
-      
-      </div>
-    
+        
+        
+        
+        
+        
+        
 
-    <div class="links">
-    
-      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
-    
-    
-    
-    
-      <a href="https://arxiv.org/abs/2111.00259" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="external nofollow noopener">HTML</a>
-    
-    
+        <span class="author-self">Md Salman Shamil</span>,
       
-      <a href="/assets/pdf/AbelianBorderArray.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank">PDF</a>
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://dibschat.github.io/" target="_blank" rel="external nofollow noopener">Dibyadip Chatterjee</a>,
       
-    
-    
-    
-    
-    
-    
-    
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://fadimesener.github.io/" target="_blank" rel="external nofollow noopener">Fadime Sener</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://scholar.google.com/citations?user=SUd2LJUAAAAJ&amp;hl=en" target="_blank" rel="external nofollow noopener">Shugao Ma</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        and <a href="https://www.comp.nus.edu.sg/~ayao/" target="_blank" rel="external nofollow noopener">Angela Yao</a>
+      
     </div>
 
-    <!-- Hidden abstract block -->
-    
-    <div class="abstract hidden">
-      <p>In this note, we consider the problem of counting and verifying abelian border arrays of binary words. We show that the number of valid abelian border arrays of length n is 2^n−1. We also show that verifying whether a given array is the abelian border array of some binary word reduces to computing the abelian border array of a specific binary word. Thus, assuming the word-RAM model, we present an O(n^2/log^2 n) time algorithm for the abelian border array verification problem.</p>
-    </div>
     
 
-    <!-- Hidden bibtex block -->
+    <div class="pub-links">
+      
+        <a href="https://link.springer.com/chapter/10.1007/978-3-031-72658-3_25" class="pub-btn" target="_blank" rel="external nofollow noopener">Paper</a>
+      
+      
+        <a href="https://arxiv.org/abs/2403.09805" class="pub-btn" target="_blank" rel="external nofollow noopener">arXiv</a>
+      
+      
+      
+        <a href="https://s-shamil.github.io/HandFormer/" class="pub-btn" target="_blank">Code</a>
+      
+    </div>
+
+    <div class="pub-venue">
+      
+      
+        <a href="https://eccv2024.ecva.net/" target="_blank" rel="external nofollow noopener">ECCV 2024</a>
+      
+    </div>
+  </div>
+</div>
+</li>
+<li>
+
+
+
+  
+  
     
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      
+      
+
+
+
+
+
+
+<div class="pub-entry" id="farheen2022revisiting">
+  <div class="pub-thumb">
+    
+      <img src="/assets/img/publication_preview/lung_tumor.png" alt="Revisiting Segmentation of Lung Tumors from CT Images" loading="lazy">
+    
+  </div>
+
+  <div class="pub-body">
+    <div class="pub-title">Revisiting Segmentation of Lung Tumors from CT Images</div>
+
+    <div class="pub-authors">
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://scholar.google.com/citations?user=nQMZRv8AAAAJ&amp;hl=en" target="_blank" rel="external nofollow noopener">Farhanaz Farheen</a>*,
+      
+        
+        
+        
+        
+        
+        
+
+        <span class="author-self">Md Salman Shamil*</span>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://sites.google.com/view/nibtehaz/" target="_blank" rel="external nofollow noopener">Nabil Ibtehaz</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        and <a href="https://msrahman.buet.ac.bd/" target="_blank" rel="external nofollow noopener">M Sohel Rahman</a>
+      
+    </div>
+
+    
+      <div class="pub-note">* equal contribution</div>
+    
+
+    <div class="pub-links">
+      
+        <a href="https://www.sciencedirect.com/science/article/abs/pii/S0010482522001779" class="pub-btn" target="_blank" rel="external nofollow noopener">Paper</a>
+      
+      
+      
+        
+        <a href="/assets/pdf/LungPaper.pdf" class="pub-btn" target="_blank">PDF</a>
+      
+      
+    </div>
+
+    <div class="pub-venue">
+      
+      
+        <a href="https://www.sciencedirect.com/journal/computers-in-biology-and-medicine" target="_blank" rel="external nofollow noopener">Computers in Biology and Medicine 2022</a>
+      
+    </div>
+  </div>
+</div>
+</li>
+<li>
+
+
+
+  
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      
+      
+
+
+
+
+
+
+<div class="pub-entry" id="shamil2021agent">
+  <div class="pub-thumb">
+    
+      <img src="/assets/img/publication_preview/covid_abm.png" alt="An Agent-Based Modeling of COVID-19: Validation, Analysis, and Recommendations" loading="lazy">
+    
+  </div>
+
+  <div class="pub-body">
+    <div class="pub-title">An Agent-Based Modeling of COVID-19: Validation, Analysis, and Recommendations</div>
+
+    <div class="pub-authors">
+      
+        
+        
+        
+        
+        
+        
+
+        <span class="author-self">Md Salman Shamil</span>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://scholar.google.com/citations?user=nQMZRv8AAAAJ&amp;hl=en" target="_blank" rel="external nofollow noopener">Farhanaz Farheen</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://sites.google.com/view/nibtehaz/" target="_blank" rel="external nofollow noopener">Nabil Ibtehaz</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        <a href="https://irtesamweb.github.io/" target="_blank" rel="external nofollow noopener">Irtesam Mahmud Khan</a>,
+      
+        
+        
+        
+        
+          
+            
+              
+              
+        
+        
+        
+
+        and <a href="https://msrahman.buet.ac.bd/" target="_blank" rel="external nofollow noopener">M Sohel Rahman</a>
+      
+    </div>
+
+    
+
+    <div class="pub-links">
+      
+        <a href="https://link.springer.com/article/10.1007/s12559-020-09801-w" class="pub-btn" target="_blank" rel="external nofollow noopener">Paper</a>
+      
+      
+      
+      
+    </div>
+
+    <div class="pub-venue">
+      
+      
+        <a href="https://link.springer.com/journal/12559" target="_blank" rel="external nofollow noopener">Cognitive Computation 2021</a>
+      
+    </div>
   </div>
 </div>
 </li>
 </ol>
-</div>
-
-      </div>
-    </section>
-    
-    <!-- Projects Section (Research Projects) -->
-    <section id="projects" class="content-section">
-      <div class="section-content">
-        <h2 class="section-title">Projects</h2>
-        <div class="research-content">
-          
-          
-            <ul>
-	<li>
-		<h4 class="text-primary font-weight-bold">
-			<b>
-				On the Utility of 3D Hand Poses for Action Recognition
-			</b>
-		</h4>
-		<h5 class="text-info h6">Keywords: Skeleton-based action recognition, 3D hand poses, Multimodal transformer.</h5>
-		<p>3D hand poses are an under-explored modality for action recognition. Poses are compact yet informative and can greatly benefit applications with limited compute budgets. However, poses alone offer an incomplete understanding of actions, as they cannot fully capture objects and environments with which humans interact. To efficiently model hand-object interactions, we propose HandFormer, a novel multimodal transformer. HandFormer combines 3D hand poses at a high temporal resolution for fine-grained motion modeling with sparsely sampled RGB frames for encoding scene semantics. Observing the unique characteristics of hand poses, we temporally factorize hand modeling and represent each joint by its short-term trajectories. This factorized pose representation combined with sparse RGB samples is remarkably efficient and achieves high accuracy. Unimodal HandFormer with only hand poses outperforms existing skeleton-based methods at 5x fewer FLOPs. With RGB, we achieve new state-of-the-art performance on Assembly101 and H2O with significant improvements in egocentric action recognition.</p>
-		<p><b>Find the project page with preprint and code <a href="https://s-shamil.github.io/HandFormer/" rel="external nofollow noopener" target="_blank">here.</a></b></p>
-	</li>
-
-	<li>
-		<h4 class="text-primary font-weight-bold">
-			<b>
-				Revisiting Segmentation of Lung Tumor from CT Images
-			</b>
-		</h4>
-		<h5 class="text-info h6">Keywords: Lung tumor, CT scan images, deep learning, discrete wavelet transform, MultiResUNet.</h5>
-		<p>Lung cancer is a leading cause of death in the world. Since the prompt diagnosis of tumors can allow oncologists to discern their nature, type, and mode of treatment, tumor detection and segmentation from CT scan images is a crucial field of study. This paper approaches lung tumor segmentation by applying two-dimensional discrete wavelet transform (DWT) on the LOTUS dataset (with 31,247 training and 4,458 testing samples) for more meticulous texture analysis while integrating information from neighboring CT slices before feeding them to a Deeply Supervised MultiResUNet model. In essence, our novel contribution has been the combination of including neighboring slices as well as two-dimensional discrete wavelet transform along with the application of deep supervision on the model architecture, which has resulted in an improved dice coefficient of 0.8472. A key characteristic of our approach is avoiding 3D kernels (despite this being a 3D segmentation task), thereby making it quite lightweight.</p>
-		<p><b>Published in <a href="https://www.journals.elsevier.com/computers-in-biology-and-medicine" rel="external nofollow noopener" target="_blank">Computers in Biology and Medicine</a>. Read the article <a href="https://www.sciencedirect.com/science/article/abs/pii/S0010482522001779" rel="external nofollow noopener" target="_blank">here</a>. An earlier version, published as a preprint, is available <a href="https://arxiv.org/pdf/2111.09262.pdf" rel="external nofollow noopener" target="_blank">here.</a></b></p>
-	</li>
-
-	<li>
-		<h4 class="text-primary font-weight-bold">
-			<b>
-				An Agent-Based Modeling of COVID-19: Validation, Analysis, and Recommendations
-			</b>
-		</h4>
-		<h5 class="text-info h6">Keywords: COVID-19, Infectious disease, Agent-Based Model, Digital Herd Immunity, Contact tracing</h5>
-		<p>The coronavirus disease 2019 (COVID-19) has resulted in an ongoing pandemic worldwide. Countries have adopted non-pharmaceutical interventions (NPI) to slow down the spread. This study proposes an agent-based model that simulates the spread of COVID-19 among the inhabitants of a city. The agent-based model can be accommodated for any location by integrating parameters specific to the city. The simulation gives the number of total COVID-19 cases. Considering each person as an agent susceptible to COVID-19, the model causes infected individuals to transmit the disease via various actions performed every hour. The model is validated by comparing the simulation to the real data of Ford County, KS, USA. Different interventions, including contact tracing, are applied on a scaled-down version of New York City, USA, and the parameters that lead to a controlled epidemic are determined. Our experiments suggest that contact tracing via smartphones with more than 60% of the population owning a smartphone combined with city-wide lockdown results in the effective reproduction number (Rt) to fall below 1 within 3 weeks of intervention. For 75% or more smartphone users, new infections are eliminated, and the spread is contained within 3 months of intervention. Contact tracing accompanied with early lockdown can suppress the epidemic growth of COVID-19 completely with sufficient smartphone owners. In places where it is difficult to ensure a high percentage of smartphone ownership, tracing only emergency service providers during a lockdown can go a long way to contain the spread.</p>
-		<p><b>Published in <a href="https://www.springer.com/journal/12559" rel="external nofollow noopener" target="_blank">Cognitive Computation</a>. Read the article <a href="https://link.springer.com/article/10.1007/s12559-020-09801-w" rel="external nofollow noopener" target="_blank">here.</a></b></p>
-	</li>
-	
-
-	<li>
-		<h4 class="text-primary font-weight-bold">
-			<b>
-				An Agent-Based Model of COVID-19 in Bangladesh
-			</b>
-		</h4>
-		<h5 class="text-info h6">Keywords: COVID-19, Infectious disease, Agent-Based Model, Bangladesh</h5>
-		<p>This research project was conducted in collaboration with Aspire to Innovate (<a href="https://a2i.gov.bd/" rel="external nofollow noopener" target="_blank">a2i.gov.bd</a>) to provide the policymakers with insights and forecasts on the spread of COVID-19 in Bangladesh. <a href="{{%20site.baseurl%20}}/assets/pdf/Letter_of_Certification_for_Fellows.pdf" target="_blank">Click here</a> to view the certificate of recognition.</p>
-		<p>In this project, we developed an agent-based model on top of a compartmental framework, resulting in a hybrid model that offers the best of both worlds – scalability like a compartmental model while preserving some important details on individuals like an agent-based model. We utilized the concept of contact matrix to simulate agent to agent interaction. We validated our model with the actual data and generated predictions on the future of the pandemic in bangladesh. Later we did a retrospective analysis with different levels of interventions. We are currently working on the manuscript.</p>
-	</li>
-	
-	<li>
-		<h4 class="text-primary font-weight-bold">
-			<b>
-				Counting and Verifying Abelian Border Arrays of Binary Words
-			</b>
-		</h4>
-		<h5 class="text-info h6">Keywords: abelian, algorithms, border array, binary word.</h5>
-		<p>In this paper, we consider the problem of counting and verifying abelian border arrays of binary words. We show that the number of valid abelian border arrays of length \(n\) is \(2^{n-1}\). We also show that verifying whether a given array is the abelian border array of some binary word reduces to computing the abelian border array of a specific binary word. Thus, assuming the word-RAM model, we present an \(O\left(\frac{n^2}{\log^2n}\right)\) time algorithm for the abelian border array verification problem.</p>
-	</li>
-</ul>
-
-          
         </div>
       </div>
     </section>
@@ -1116,15 +1108,27 @@ body {
           
           
             <ul>
+	<li> Courses instructed as a Lecturer at the Department of ECE, NSU.
+	<ul>
+		<li>
+			<b>CSE 115: Programming Language I</b>
+		</li>
+		<li>
+			<b>CSE 273: Theory of Computation</b>
+		</li>
+		<li>
+			<b>CSE 323: Operating System Design</b>
+		</li>
+	</ul>
+	</li>
+
 	<li> Teaching Assistant duty at SoC, NUS.
 	<ul>
 		<li>
 			<b>CS4243 Computer Vision and Pattern Recognition</b>. Instructor: <a href="https://www.comp.nus.edu.sg/~ayao/" rel="external nofollow noopener" target="_blank">Angela Yao</a>
-			<p>Designed and graded lab sessions, assignments, and other assessments. Assisted in coordinating logistical aspects.</p>
 		</li>
 		<li>
 			<b>BT3017 Feature Engineering for Machine Learning</b>. Instructor: <a href="https://www.comp.nus.edu.sg/~ngtk/" rel="external nofollow noopener" target="_blank">NG Teck Khim</a>
-			<p>Conducted tutorial classes for teaching data handling and feature engineering. Evaluated assignments and provided consultation hours.</p>
 		</li>
 	</ul>
 	</li>
@@ -1164,9 +1168,7 @@ body {
 
 </ul>
 
-<!-- 
-
-	<!-- <ul>
+<!-- <ul>
 		<li>
 			<b>CSE 423: Simulation and Modeling [Fall 2021, Summer 2021]</b>
 			<p>Simulation methods, model building, random number generator, statistical analysis of results, validation and verification techniques; Digital simulation of continuous system; Simulation and analytical methods for analysis of computer systems and practical problems in business and practice; Introduction to simulation packages.</p>
@@ -1201,6 +1203,39 @@ body {
 		</li>
 		
 	</ul> -->
+
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="content-section">
+      <div class="section-content">
+        <h2 class="section-title">Services</h2>
+        <div class="services-content">
+          
+          
+            <h4 id="reviewing">Reviewing</h4>
+<ul>
+  <li>
+<strong>Conferences:</strong> <strong>CVPR</strong> (2025), <strong>ECCV</strong> (2024), <strong>NeurIPS</strong> (2026), <strong>BMVC</strong> (2024, 2025, 2026), <strong>CVPR Workshops</strong> (2024, 2025)</li>
+</ul>
+
+<h4 id="policy-research">Policy Research</h4>
+<ul>
+  <li>
+<strong>COVID-19 forecasting, Aspire to Innovate (a2i), Government of Bangladesh</strong> <span style="white-space: nowrap;">(2020–21)</span><br>
+Member of Prof. M. Sohel Rahman’s BUET team building forecasting models for national
+pandemic response. <a href="/assets/pdf/Letter_of_Certification_for_Fellows.pdf" target="_blank" style="background: #20b2aa; color: white; padding: 3px 6px; border-radius: 4px; text-decoration: none; white-space: nowrap;"><i class="fas fa-external-link-alt"></i> Certificate</a>
+</li>
+</ul>
+
+<h4 id="outreach">Outreach</h4>
+<ul>
+  <li>
+<strong>Academic team member, Bangladesh Physics Olympiad (BdPhO)</strong> (2018)</li>
+</ul>
 
           
         </div>
@@ -1252,6 +1287,9 @@ body {
     <!-- Blog Section -->
     
   </main>
+
+  <!-- jQuery -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
 
   <!-- Bootsrap & MDB scripts -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.4.4/umd/popper.min.js" integrity="sha512-eUQ9hGdLjBjY3F41CScH3UX+4JDSI9zXeroz7hJ+RteoCaY+GP/LDoM8AO+Pt+DRFw3nXqsjh9Zsts8hnYv8/A==" crossorigin="anonymous"></script>

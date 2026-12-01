@@ -5,31 +5,71 @@
 @string{aps = {American Physical Society,}}
 
 
+% TODO: add html={...} (Paper button) once the EACL 2027 proceedings are out
+@inproceedings{shamil2027generic,
+  abbr={EACL},
+  title={Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning},
+  author={Shamil, Md Salman and Arefeen, Md Adnan},
+  booktitle={Findings of the Association for Computational Linguistics: EACL 2027},
+  year={2027},
+  venue={EACL 2027 (Findings)},
+  venue_url={https://2027.eacl.org/},
+  preprint={https://arxiv.org/abs/2611.37419},
+  preview={generic_not_wrong.png},
+  selected=true
+}
+
+@article{niloy2026enaco,
+  abbr={SWEVO},
+  title={EN-ACO: Rethinking Heuristic Learning and Pheromone Update Rules for Neural Ant Colony Optimization},
+  author={Niloy, Md Nayem Ahmed and Sarwar, Md Saif and Shamil, Md Salman and Anik, Azizur Rahman and Nayeem, Muhammad Ali and Rahman, M Sohel and Arefeen, Md Adnan},
+  journal={Swarm and Evolutionary Computation},
+  year={2026},
+  publisher={Elsevier},
+  venue={Swarm and Evolutionary Computation 2026},
+  venue_url={https://www.sciencedirect.com/journal/swarm-and-evolutionary-computation},
+  html={https://www.sciencedirect.com/science/article/abs/pii/S2210650226003287},
+  preprint={https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7203457},
+  preview={en_aco.png},
+  selected=true
+}
+
 @inproceedings{shamil2024utility,
   abbr={ECCV},
-  title={On the utility of 3d hand poses for action recognition},
+  title={On the Utility of 3D Hand Poses for Action Recognition},
   author={Shamil, Md Salman and Chatterjee, Dibyadip and Sener, Fadime and Ma, Shugao and Yao, Angela},
   booktitle={European Conference on Computer Vision},
   pages={436--454},
   year={2024},
   organization={Springer},
+  venue={ECCV 2024},
+  venue_url={https://eccv2024.ecva.net/},
+  code={https://s-shamil.github.io/HandFormer/},
+  preview={handformer.png},
   abstract={3D hand poses are an under-explored modality for action recognition. Poses are compact yet informative and can greatly benefit applications with limited compute budgets. However, poses alone offer an incomplete understanding of actions, as they cannot fully capture objects and environments with which humans interact. To efficiently model hand-object interactions, we propose HandFormer, a novel multimodal transformer. HandFormer combines 3D hand poses at a high temporal resolution for fine-grained motion modeling with sparsely sampled RGB frames for encoding scene semantics. Observing the unique characteristics of hand poses, we temporally factorize hand modeling and represent each joint by its short-term trajectories. This factorized pose representation combined with sparse RGB samples is remarkably efficient and achieves high accuracy. Unimodal HandFormer with only hand poses outperforms existing skeleton-based methods at 5× fewer FLOPs. With RGB, we achieve new state-of-the-art performance on Assembly101 and H2O with significant improvements in egocentric action recognition.},
-  html={https://s-shamil.github.io/HandFormer/},
+  html={https://link.springer.com/chapter/10.1007/978-3-031-72658-3_25},
+  preprint={https://arxiv.org/abs/2403.09805},
   pdf={HandFormer.pdf},
   selected=true
 }
 
 @article{farheen2022revisiting,
   abbr={CIBM},
-  title={Revisiting segmentation of lung tumors from CT images},
+  title={Revisiting Segmentation of Lung Tumors from CT Images},
   author={Farheen, Farhanaz and Shamil, Md Salman and Ibtehaz, Nabil and Rahman, M Sohel},
   journal={Computers in Biology and Medicine},
+  venue={Computers in Biology and Medicine 2022},
+  venue_url={https://www.sciencedirect.com/journal/computers-in-biology-and-medicine},
+  equal_contrib={2},
+  preview={lung_tumor.png},
   pages={105385},
   year={2022},
   publisher={Elsevier},
   abstract={Lung cancer is a leading cause of death throughout the world. Because the prompt diagnosis of tumors allows oncologists to discern their nature, type, and mode of treatment, tumor detection and segmentation from CT scan images is a crucial field of study. This paper investigates lung tumor segmentation via a two-dimensional Discrete Wavelet Transform (DWT) on the LOTUS dataset (31,247 training, and 4458 testing samples) and a Deeply Supervised MultiResUNet model. Coupling the DWT, which is used to achieve a more meticulous textural analysis while integrating information from neighboring CT slices, with the deep supervision of the model architecture results in an improved dice coefficient of 0.8472. A key characteristic of our approach is its avoidance of 3D kernels (despite being used for a 3D segmentation task), thereby making it quite lightweight.},
   html={https://www.sciencedirect.com/science/article/abs/pii/S0010482522001779},
-  pdf={LungPaper.pdf}
+  pdf={LungPaper.pdf},
+  manuscript={LungPaper.pdf},
+  selected=true
 }
 
 @article{shamil2021agent,
@@ -37,12 +77,16 @@
   title={An Agent-Based Modeling of COVID-19: Validation, Analysis, and Recommendations},
   author={Shamil, Md Salman and Farheen, Farhanaz and Ibtehaz, Nabil and Khan, Irtesam Mahmud and Rahman, M Sohel},
   journal={Cognitive Computation},
+  venue={Cognitive Computation 2021},
+  venue_url={https://link.springer.com/journal/12559},
+  preview={covid_abm.png},
   pages={1--12},
   year={2021},
   publisher={Springer US},
   abstract={The coronavirus disease 2019 (COVID-19) has resulted in an ongoing pandemic worldwide. Countries have adopted non-pharmaceutical interventions (NPI) to slow down the spread. This study proposes an agent-based model that simulates the spread of COVID-19 among the inhabitants of a city. The agent-based model can be accommodated for any location by integrating parameters specific to the city. The simulation gives the number of total COVID-19 cases. Considering each person as an agent susceptible to COVID-19, the model causes infected individuals to transmit the disease via various actions performed every hour. The model is validated by comparing the simulation to the real data of Ford County, KS, USA. Different interventions, including contact tracing, are applied on a scaled-down version of New York City, USA, and the parameters that lead to a controlled epidemic are determined. Our experiments suggest that contact tracing via smartphones with more than 60% of the population owning a smartphone combined with city-wide lockdown results in the effective reproduction number (Rt) to fall below 1 within 3 weeks of intervention. For 75% or more smartphone users, new infections are eliminated, and the spread is contained within 3 months of intervention. Contact tracing accompanied with early lockdown can suppress the epidemic growth of COVID-19 completely with sufficient smartphone owners. In places where it is difficult to ensure a high percentage of smartphone ownership, tracing only emergency service providers during a lockdown can go a long way to contain the spread.},
   html={https://link.springer.com/article/10.1007/s12559-020-09801-w},
-  pdf={Shamil2021.pdf}
+  pdf={Shamil2021.pdf},
+  selected=true
 }
 
 

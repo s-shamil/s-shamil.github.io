@@ -66,19 +66,6 @@ body {
 }
 </style>
 
-<!-- Theming - load immediately for proper dark mode -->
-{% if site.enable_darkmode %}
-<script>
-// Inline critical theme detection to prevent flash
-(function() {
-  const theme = localStorage.getItem('theme') || 'light';
-  if (theme === 'dark') {
-    document.documentElement.setAttribute('data-theme', 'dark');
-  }
-})();
-</script>
-{% endif %}
-
 {% if site.enable_google_analytics %}
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
