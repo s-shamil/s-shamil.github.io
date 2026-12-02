@@ -232,7 +232,7 @@
   padding: 3rem 2.5rem;
   
   @media (max-width: 768px) {
-    padding: 2rem 1.5rem;
+    padding: 2rem 1rem;
   }
   
   &:first-child {
@@ -243,6 +243,14 @@
 .section-content {
   max-width: 65%;
   margin: 0 auto;
+
+  @media (max-width: 1200px) {
+    max-width: 90%;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 100%;
+  }
 }
 
 .section-title {
